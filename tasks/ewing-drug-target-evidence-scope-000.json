@@ -1,0 +1,35 @@
+{
+  "id": "ewing-drug-target-evidence-scope-000",
+  "title": "Scope, candidate-target shortlist + in-scope source list (license-screened) with inclusion/exclusion criteria",
+  "project": "ewing-drug-target-evidence",
+  "type": "research",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "ewing-sarcoma", "drug-targets", "bioinformatics", "research"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Ewing-Drug-Target-Evidence is an open, RESEARCH-ONLY evidence base on candidate drug targets and drug-repurposing hypotheses for Ewing Sarcoma, a rare cancer of children, adolescents, and young adults. It is not medical advice and not a treatment tool. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and any identifiable patient data are out of scope); every source's license verified before use (non-commercial-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never in the shipped output); provenance on every assertion. This is the cold-start task that fixes scope and screens sources before any ingestion. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Define the project's candidate-target shortlist and explicit inclusion/exclusion criteria, and screen every prospective data source for license + open/aggregate/de-identified eligibility, producing the scoping document that gates all downstream ingestion, extraction, and card work.",
+  "acceptanceCriteria": [
+    "Defines the candidate-target shortlist and explicit inclusion/exclusion criteria (depth over breadth; anchored on the EWSR1-FLI1/ETS axis, its genetic dependencies, and well-studied repurposing candidates)",
+    "Screens each prospective source as open-access / aggregate / de-identified and records the in/out decision (in-scope: Open Targets, DGIdb, ChEMBL, DepMap [cell-line aggregate], Broad Drug Repurposing Hub, PMC Open-Access Subset, ClinicalTrials.gov [context only])",
+    "Explicitly excludes controlled-access repositories (dbGaP, EGA, individual-level biobanks), any identifiable patient data, and non-commercial-restricted sources (COSMIC, OncoKB, academic-only DrugBank fields) from anything that ships",
+    "Records the project-wide 'research use only - not medical advice' framing and notes that any patient-facing layer is HIGH-tier and gated behind a blocking oncologist + patient-advocate review",
+    "Establishes that each in-scope source still requires a verified license-register entry (license-001) and version-pinning before its content is used",
+    "Reviewed by the maintainer and the license & compliance reviewer (decision + rationale recorded)"
+  ],
+  "resources": [
+    "planning/projects/ewing-drug-target-evidence/PLAN.md",
+    "CLAUDE.md",
+    "docs/good-deed-definition.md",
+    "packages/schema/src/schemas.ts",
+    "planning/ROADMAP.md"
+  ],
+  "output": "A reviewed scoping document defining the candidate-target shortlist, inclusion/exclusion criteria, and the license-screened in-scope source list (with explicit exclusions) - the contract that the license register (license-001), data schema (schema-002), and all ingestion tasks (M1) build against.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
