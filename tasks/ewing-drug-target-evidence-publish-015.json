@@ -1,0 +1,31 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-publish-015",
+  "title": "Publish versioned, checksummed, DOI-minted open dataset + datasheet + research-facing static site",
+  "type": "code",
+  "priority": "high",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "drug-targets",
+    "publishing",
+    "open-data"
+  ],
+  "riskTier": "medium",
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "context": "This task publishes the cards + dataset as a versioned, checksummed, DOI-minted open release under CC-BY-4.0 with a datasheet (honoring per-source attribution + share-alike) and a research-facing static site. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Publish the dataset + cards + datasheet as a versioned, checksummed, DOI-minted CC-BY-4.0 release (honoring per-source attribution and ChEMBL share-alike) plus a research-facing accessible static site rendering cards with citations and the 'research use only' framing.",
+  "acceptanceCriteria": [
+    "Dataset + cards + datasheet (with attribution + license per source, share-alike honored) published under CC-BY-4.0; checksummed; DOI-minted (citable, immutable release)",
+    "Research-facing static site renders cards accessibly with citations and the 'research use only' framing",
+    "Reviewed by the maintainer"
+  ],
+  "output": "/output/release/ — versioned, checksummed, DOI-minted open dataset + datasheet + research-facing static site.",
+  "outputLicense": "CC-BY-4.0"
+}

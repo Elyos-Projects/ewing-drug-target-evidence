@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-api-023",
+  "title": "Read-only query API + machine-readable export of the evidence base",
+  "type": "code",
+  "priority": "low",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "drug-targets",
+    "api",
+    "tooling"
+  ],
+  "riskTier": "low",
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "context": "Backlog item (after M3): a read-only query API and machine-readable export so others can reuse the evidence base, preserving provenance and the 'research use only' framing. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Build a read-only query API and machine-readable export of the evidence base that preserves provenance, license metadata, and the 'research use only' framing on every record.",
+  "acceptanceCriteria": [
+    "Read-only query API + machine-readable export of the evidence base (no write paths)",
+    "Every exported record carries provenance + license metadata + 'research use only' framing",
+    "Reuse-friendly, documented, and tested",
+    "Reviewed by the maintainer"
+  ],
+  "output": "Read-only query API + machine-readable export PR (provenance + license metadata preserved).",
+  "outputLicense": "MIT"
+}

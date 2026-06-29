@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-trials-026",
+  "title": "Deeper ClinicalTrials.gov context linkage (context-only; hand off finding to ewing-trial-finder)",
+  "type": "data",
+  "priority": "low",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "clinical-trials",
+    "context",
+    "cross-project"
+  ],
+  "riskTier": "medium",
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "context": "Backlog item: deeper ClinicalTrials.gov context linkage to targets/drugs — context only, never enrollment advice — handing the trial-finding function off to the sibling ewing-trial-finder project. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Produce a deeper ClinicalTrials.gov context linkage dataset connecting trials to targets/drugs as context only (never enrollment advice), structured for hand-off of the trial-finding function to ewing-trial-finder.",
+  "acceptanceCriteria": [
+    "Links ClinicalTrials.gov records to targets/drugs as context only - never enrollment advice or eligibility determination",
+    "Every linkage fully sourced; same license/controlled-access bar; research use only",
+    "Trial-finding/matching is explicitly handed off to ewing-trial-finder, not performed here",
+    "Reviewed by the license & compliance reviewer and the maintainer"
+  ],
+  "output": "/output/trials-context-links dataset — context-only ClinicalTrials.gov-to-target/drug linkage; trial-finding handed to ewing-trial-finder.",
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-patient-018",
+  "title": "Plain-language Ewing research/target education (NCI/COG/ESMO/CCLG only; 'not medical advice'; WCAG 2.2 AA)",
+  "type": "writing",
+  "priority": "medium",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "patient-education",
+    "accessibility",
+    "safety"
+  ],
+  "riskTier": "high",
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "context": "This HIGH-tier, blocking-gated task writes plain-language Ewing research/target education sourced ONLY to NCI/COG/ESMO/CCLG, labeled 'informational, not medical advice; consult your care team', meeting WCAG 2.2 AA. It ships only after BOTH the oncologist and advocate give blocking sign-off (gated by patient-017). Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Write plain-language Ewing research/target patient education sourced only to NCI/COG/ESMO/CCLG, with a persistent 'not medical advice' label, honest hope-harm framing, WCAG 2.2 AA accessibility, and BLOCKING dual oncologist+advocate sign-off before anything ships.",
+  "acceptanceCriteria": [
+    "Plain-language; sourced only to NCI/COG/ESMO/CCLG (no primary-literature claims surfaced as patient guidance); every claim attributed",
+    "Persistent 'informational, not medical advice; consult your care team' label; no treatment/dosing/enrollment recommendation; honest hope-harm framing (no false hope)",
+    "Meets WCAG 2.2 AA + a plain-language readability target",
+    "BLOCKING sign-off by BOTH the oncologist AND the advocate recorded before any item ships; either can block; a block stands until re-worked and re-signed-off"
+  ],
+  "output": "/output/patient-education/ — plain-language Ewing research/target education (NCI/COG/ESMO/CCLG only; 'not medical advice'; WCAG 2.2 AA) — ships only after dual blocking sign-off.",
+  "outputLicense": "CC-BY-4.0"
+}

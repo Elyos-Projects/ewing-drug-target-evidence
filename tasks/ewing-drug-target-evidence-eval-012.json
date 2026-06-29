@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-eval-012",
+  "title": "Extraction-accuracy kill-gate (expert-audited sample >=95%) + grounded-vs-blank-slate eval",
+  "type": "code",
+  "priority": "high",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "drug-targets",
+    "evaluation",
+    "quality"
+  ],
+  "riskTier": "medium",
+  "deliverable": "pr",
+  "tokenEstimate": "small",
+  "context": "This task implements the extraction-accuracy kill-gate: an expert audits a random sample of assertions against cited sources and >=95% must match before card production scales, plus a grounded-vs-blank-slate LLM-judge eval. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Implement the extraction-accuracy kill-gate (expert-audited random sample must match cited sources at >=95%) and a grounded+cited vs blank-slate LLM-judge evaluation that gates scaling card production.",
+  "acceptanceCriteria": [
+    "Expert audits a random sample of extracted assertions against their cited sources; >=95% must match or extraction is fixed and re-audited before scaling card production",
+    "A grounded+cited vs blank-slate LLM-judge eval shows grounded+cited trends clearly ahead",
+    "Kill-gate is enforced as a blocking gate before M3 card scaling",
+    "Reviewed by a domain expert and the maintainer"
+  ],
+  "output": "Eval PR: extraction-accuracy kill-gate (>=95% expert-audited) + grounded-vs-blank-slate LLM-judge eval, blocking M3 scaling on failure.",
+  "outputLicense": "MIT"
+}

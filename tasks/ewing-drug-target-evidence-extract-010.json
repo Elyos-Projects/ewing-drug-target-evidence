@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-extract-010",
+  "title": "Human-verified LLM-assisted evidence extraction (full provenance; no auto-publish)",
+  "type": "code",
+  "priority": "high",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "drug-targets",
+    "evidence-extraction",
+    "provenance"
+  ],
+  "riskTier": "medium",
+  "deliverable": "pr",
+  "tokenEstimate": "large",
+  "context": "This task builds the LLM-assisted evidence extraction pipeline where every assertion carries full provenance and nothing is auto-published — a human verifies before anything enters the evidence base. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Build an LLM-assisted evidence-extraction pipeline that emits fully-provenanced candidate assertions for mandatory human verification before entry, excluding retracted sources and flagging preprints.",
+  "acceptanceCriteria": [
+    "Each extracted assertion carries claim + source + locator/quote + retrieval date + source version + evidence type + extractor/model version + confidence",
+    "No assertion is auto-published; a human verifies before it enters the evidence base; no-source-no-claim test passes",
+    "Retracted sources excluded; preprints flagged",
+    "Reviewed by the maintainer and a domain expert"
+  ],
+  "output": "Extraction-pipeline PR producing human-verification-queued, fully-provenanced candidate assertions (no auto-publish).",
+  "outputLicense": "MIT"
+}

@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-patient-017",
+  "title": "Secure pediatric oncologist + patient advocate + advocacy partner (blocking-gate prerequisite)",
+  "type": "research",
+  "priority": "medium",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "patient-education",
+    "governance",
+    "safety"
+  ],
+  "riskTier": "high",
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "context": "M5 (patient/family education) does NOT start unless BOTH a credentialed pediatric oncologist AND a patient/family advocate are secured. This task secures and records that blocking-gate prerequisite. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Secure and record (with consent and COI disclosure) a credentialed pediatric oncologist and a patient/family advocate as the blocking-gate prerequisite for any patient-facing layer; if not secured, M5 does not start and only the research layer ships.",
+  "acceptanceCriteria": [
+    "A credentialed pediatric oncologist AND a patient/family advocate are secured and recorded (with consent, COI disclosed)",
+    "verifiedNeed for patient tasks flips to true only when both are in place",
+    "If not secured, M5 does not start and the project ships the research layer only",
+    "Reviewed by the steward, oncologist, and advocate"
+  ],
+  "output": "review/m5-gate.md — recorded pediatric oncologist + patient/family advocate engagement (consent + COI) or a documented decision not to start M5.",
+  "outputLicense": "CC-BY-4.0"
+}

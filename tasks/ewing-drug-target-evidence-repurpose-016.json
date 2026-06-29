@@ -1,0 +1,31 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-repurpose-016",
+  "title": "Map approved/clinical-stage drugs to Ewing targets with feasibility + safety caveats (research-only)",
+  "type": "research",
+  "priority": "medium",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "drug-targets",
+    "drug-repurposing",
+    "research"
+  ],
+  "riskTier": "medium",
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "context": "This task maps approved/clinical-stage drugs to graded Ewing targets as a research-only repurposing analysis with explicit feasibility/safety caveats, zero clinical-use implication, and commercial neutrality. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Produce a research-only repurposing analysis linking cleared-source approved/clinical-stage drug data to graded Ewing targets, with full sourcing, explicit feasibility/safety caveats, zero clinical-use implication, and commercial neutrality.",
+  "acceptanceCriteria": [
+    "Links cleared-source drug data (Drug Repurposing Hub, ChEMBL, DGIdb) to graded targets; every link fully sourced",
+    "Explicit feasibility + safety caveats (e.g. pediatric tox/dosing unknowns flagged); zero implication of clinical use; commercially neutral (no single-company steering)",
+    "'Research use only - not medical advice' framing; domain-expert reviewed"
+  ],
+  "output": "/output/repurposing-analysis.md — sourced, honestly-caveated research-only repurposing card extension; no clinical-use implication.",
+  "outputLicense": "CC-BY-4.0"
+}

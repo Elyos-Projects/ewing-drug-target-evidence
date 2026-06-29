@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-deliver-019",
+  "title": "Secure beneficiary/steward + recorded adoption of the evidence base (the deed)",
+  "type": "research",
+  "priority": "high",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "drug-targets",
+    "delivery",
+    "adoption"
+  ],
+  "riskTier": "medium",
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "context": "This is the deed: secure a real Ewing/sarcoma research group, cooperative-group science committee, or research-funding advocacy org as beneficiary, assign a steward, and record demonstrable adoption of the evidence base. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Secure a real research-community beneficiary and steward for the evidence base, flip verifiedNeed to true, and record a beneficiary-attested use of the evidence base — or apply the build-vs-mothball/pivot rule if no beneficiary is secured by the deadline.",
+  "acceptanceCriteria": [
+    "A real Ewing/sarcoma research group, cooperative-group science committee, or research-funding advocacy org is secured; steward assigned; verifiedNeed flips to true",
+    "The beneficiary demonstrably uses the evidence base in a recorded way (target prioritization, review scoping, or funding input), beneficiary-attested",
+    "If no beneficiary by ~2027-03-31, apply the build-vs-mothball/pivot rule (PLAN exec summary): pivot the cards into a sibling project (ewsr1-fli1-knowledge-graph / ewing-open-data-catalog) or mothball to maintenance-only - recorded in governance - rather than ship to no one",
+    "Reviewed by the steward and a domain expert"
+  ],
+  "output": "review/delivery.md — secured beneficiary/steward + recorded, beneficiary-attested adoption, or a recorded build-vs-mothball/pivot decision.",
+  "outputLicense": "CC-BY-4.0"
+}

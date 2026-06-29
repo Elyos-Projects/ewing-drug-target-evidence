@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-rubric-003",
+  "title": "Open evidence-grading rubric + mandatory conflicting/negative-evidence + uncertainty spec",
+  "type": "design-spec",
+  "priority": "high",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "drug-targets",
+    "evidence-grading",
+    "research"
+  ],
+  "riskTier": "medium",
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "context": "Honest evidence grading is the core of this research deliverable. This task publishes an open evidence-tiering rubric that makes conflicting/negative evidence a first-class required field and is free of NC-restricted schemes. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Publish an open evidence-grading rubric with explicit per-assertion uncertainty, mandatory conflicting/negative-evidence capture, pre-registered inclusion criteria, and preprint/retracted flags — depending on no NC-restricted scheme.",
+  "acceptanceCriteria": [
+    "Publishes an open evidence-tiering rubric (genetic dependency / expression-biomarker / in-vitro / in-vivo-PDX / clinical-stage) with an explicit uncertainty level per assertion, and does NOT depend on any NC-restricted scheme (e.g. OncoKB)",
+    "Makes conflicting/negative evidence a required, first-class field, and defines pre-registered inclusion criteria to prevent cherry-picking",
+    "Defines preprint-vs-peer-reviewed and retracted flags",
+    "Reviewed by a domain expert (decision + rationale recorded)"
+  ],
+  "output": "review/evidence-grading-rubric.md — the open grading + uncertainty + conflicting-evidence spec applied in grade-011 and the cards.",
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,31 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-cards-013",
+  "title": "Generate target evidence cards for the shortlist (sourced, graded, conflicting evidence, 'research use only')",
+  "type": "writing",
+  "priority": "high",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "drug-targets",
+    "evidence-cards",
+    "research"
+  ],
+  "riskTier": "medium",
+  "deliverable": "document",
+  "tokenEstimate": "large",
+  "context": "This task generates the target evidence cards for the shortlist defined in scope-000 — fully sourced, graded, with conflicting/negative evidence shown and a persistent 'research use only' banner. The shortlist is fixed by scope-000 and not enumerated here, so this is one card-generation task covering the shortlist rather than per-target fan-out. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Generate one fully-sourced, graded target evidence card per shortlisted target with conflicting/negative evidence, repurposing notes, open questions, full versioned citations, validity dates, and a persistent 'research use only - not medical advice' banner.",
+  "acceptanceCriteria": [
+    "One card per shortlisted target: mechanism, evidence by type with grades + uncertainty, conflicting/negative evidence shown, repurposing notes, open questions, full citations with source versions, lastVerified/validUntil, and a persistent 'research use only - not medical advice' banner",
+    "100% provenance coverage (no-source-no-claim test passes); 0 retracted citations; 0 NC/controlled-access data",
+    "Reviewed by a domain expert (dual sign-off occurs in review-014 before publish)"
+  ],
+  "output": "/output/cards/ — target evidence cards for the shortlist (sourced, graded, conflicting evidence shown, 'research use only' banner).",
+  "outputLicense": "CC-BY-4.0"
+}

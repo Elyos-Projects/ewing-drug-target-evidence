@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-license-001",
+  "title": "Per-source license register + compliance policy (open/aggregate/de-identified only; NC + controlled-access excluded)",
+  "type": "design-spec",
+  "priority": "high",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "drug-targets",
+    "licensing",
+    "compliance"
+  ],
+  "riskTier": "medium",
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "context": "Ewing-Drug-Target-Evidence is an open, RESEARCH-ONLY evidence base on candidate drug targets and repurposing hypotheses for Ewing Sarcoma. This task creates the license register and compliance policy that becomes the single source of truth the license-compatibility and controlled-access-exclusion CI tests check against. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Produce a per-source license register and binding compliance policy that records each source's license terms and an in/out/quarantine decision, and serves as the machine-checkable authority for all downstream license-compatibility and controlled-access-exclusion tests.",
+  "acceptanceCriteria": [
+    "A register entry per source: name, version/release, URL, license, commercial-use (y/n), derivatives (y/n), share-alike (y/n), attribution requirement, in/out/quarantine decision + rationale",
+    "Encodes the binding policy: open/aggregate/de-identified only; NC + controlled-access excluded from shipped output; ChEMBL share-alike obligation tracked; per-article PMC-OA licensing recorded",
+    "Becomes the single source of truth the license-compatibility + controlled-access-exclusion CI tests check against",
+    "Reviewed by the license & compliance reviewer and the maintainer (decision + rationale recorded)"
+  ],
+  "output": "review/license-register.md (and machine-readable register) — the authoritative per-source license + compliance record that CI license/controlled-access tests validate against.",
+  "outputLicense": "CC-BY-4.0"
+}

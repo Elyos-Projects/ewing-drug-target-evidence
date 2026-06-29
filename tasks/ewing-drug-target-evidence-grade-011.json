@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-grade-011",
+  "title": "Apply grading rubric + capture conflicting/negative evidence + uncertainty per target",
+  "type": "code",
+  "priority": "high",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "drug-targets",
+    "evidence-grading",
+    "research"
+  ],
+  "riskTier": "medium",
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "context": "This task applies the open grading rubric (003) to verified assertions, capturing conflicting/negative evidence as a required field and an explicit uncertainty level per target. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Apply the open grading rubric to verified assertions, grading each target/assertion with explicit uncertainty and capturing conflicting/negative evidence as a required field under pre-registered inclusion criteria.",
+  "acceptanceCriteria": [
+    "Each target/assertion graded per the open rubric with an explicit uncertainty level",
+    "Conflicting/negative evidence captured as a required field wherever it exists; pre-registered inclusion criteria applied (no cherry-picking)",
+    "Domain-expert review confirms grading is honest and faithful",
+    "Reviewed by a domain expert"
+  ],
+  "output": "Grading PR: rubric applied per target with uncertainty + required conflicting/negative-evidence capture.",
+  "outputLicense": "MIT"
+}
