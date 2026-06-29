@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-schema-002",
+  "title": "Evidence/Target/Drug/Source/Card data schema + provenance model (no-source-no-claim)",
+  "type": "design-spec",
+  "priority": "high",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "drug-targets",
+    "data-modeling",
+    "provenance"
+  ],
+  "riskTier": "medium",
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "context": "The evidence base needs a stable data model before ingestion. This task defines the Evidence, Target, Drug, Source, and Card schemas plus the provenance model that enforces no-source-no-claim. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Define the Evidence/Target/Drug/Source/Card data schema and a provenance model in which every assertion carries its source, locator, version, and retrieval metadata so that no-source-no-claim can be machine-enforced.",
+  "acceptanceCriteria": [
+    "Defines schemas for Target, Drug, Source, Evidence assertion, and Card entities with explicit fields and types",
+    "Provenance model requires every assertion to carry claim + source + locator/quote + retrieval date + source version + evidence type, enabling a no-source-no-claim test",
+    "Schema carries evidence-type, uncertainty, conflicting-evidence, retracted, and preprint fields so the grading rubric (003) and extraction (010) can populate them",
+    "Reviewed by the maintainer and a domain expert (decision + rationale recorded)"
+  ],
+  "output": "review/data-schema.md (+ schema definitions) — the Evidence/Target/Drug/Source/Card model and provenance contract used by ingestion, extraction, grading, and card tasks.",
+  "outputLicense": "CC-BY-4.0"
+}

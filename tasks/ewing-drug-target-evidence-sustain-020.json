@@ -1,0 +1,31 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-sustain-020",
+  "title": "Refresh cadence (validUntil + source re-pin + retraction re-screen) + maintenance rotation + outcomes tracking",
+  "type": "maintenance",
+  "priority": "medium",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "drug-targets",
+    "maintenance",
+    "sustainability"
+  ],
+  "riskTier": "medium",
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "context": "This task defines the sustainability layer: a refresh cadence (source re-pin + literature/trials + retraction re-screen), a staleness fail-safe on lastVerified/validUntil, a named maintenance rotation, and an outcomes dashboard tracking adoption/impact rather than downloads. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Define and put in force a refresh cadence with staleness fail-safe, a named maintenance rotation, and an outcomes dashboard tracking adoption and research-prioritization impact and audit status.",
+  "acceptanceCriteria": [
+    "Refresh cadence defined: source re-pin + literature/trials re-screen (incl. retraction re-screen); lastVerified/validUntil staleness fail-safe in force (stale cards auto-flagged/withheld until re-signed-off); each refresh a new checksummed, DOI-minted release with a changelog",
+    "Named maintenance rotation; outcomes dashboard tracks adoption + research-prioritization impact + audit status (not download counts)",
+    "Reviewed by the maintainer and the steward"
+  ],
+  "output": "review/sustainability.md — refresh cadence + staleness fail-safe + maintenance rotation + outcomes dashboard spec.",
+  "outputLicense": "CC-BY-4.0"
+}

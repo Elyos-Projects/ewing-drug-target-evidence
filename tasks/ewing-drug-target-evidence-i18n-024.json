@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-i18n-024",
+  "title": "Translate patient-education layer (per-language expert + advocate review)",
+  "type": "writing",
+  "priority": "low",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "patient-education",
+    "translation",
+    "accessibility"
+  ],
+  "riskTier": "high",
+  "deliverable": "translation",
+  "tokenEstimate": "medium",
+  "context": "Backlog item, only if M5 shipped: translate the patient-education layer. HIGH-tier per language, requiring per-language credentialed reviewer + advocate sign-off. Languages are not enumerated in the plan, so this is one representative per-language translation task; concrete languages expand on partner/scope confirmation. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Translate the shipped patient-education layer into a target language with per-language credentialed expert + advocate blocking review, preserving the 'not medical advice' framing, accuracy, and WCAG 2.2 AA — only if M5 shipped.",
+  "acceptanceCriteria": [
+    "Only proceeds if the M5 patient-education layer shipped; each language is a HIGH-tier item",
+    "Per-language credentialed reviewer + patient/family advocate blocking sign-off recorded; either can block",
+    "Translation preserves the 'informational, not medical advice; consult your care team' framing, every attribution, and WCAG 2.2 AA; no treatment/dosing/enrollment recommendation introduced",
+    "Concrete target languages are added on partner/scope confirmation (not fabricated here)"
+  ],
+  "output": "/output/patient-education/<lang>/ — per-language translation of the patient-education layer (dual blocking sign-off; 'not medical advice' preserved).",
+  "outputLicense": "CC-BY-4.0"
+}

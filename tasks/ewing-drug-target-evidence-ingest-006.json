@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-ingest-006",
+  "title": "ChEMBL (CC-BY-SA, share-alike tracked) + Broad Drug Repurposing Hub connectors",
+  "type": "code",
+  "priority": "high",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "drug-targets",
+    "data-ingestion",
+    "chembl"
+  ],
+  "riskTier": "medium",
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "context": "This task builds connectors for ChEMBL (CC-BY-SA, whose share-alike obligation must be tracked) and the Broad Drug Repurposing Hub. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Build version-pinned connectors for ChEMBL and the Broad Drug Repurposing Hub with provenance, explicitly tracking ChEMBL's CC-BY-SA share-alike obligation in the license register.",
+  "acceptanceCriteria": [
+    "ChEMBL and Broad Drug Repurposing Hub connectors ingest at a pinned release with provenance + license-register entries",
+    "ChEMBL CC-BY-SA share-alike obligation tracked and propagated to the downstream datasheet/publish step",
+    "Ingested records conform to the data schema (002); license-compatibility tests stay green",
+    "Reviewed by the license & compliance reviewer and the maintainer"
+  ],
+  "output": "Connectors PR ingesting version-pinned ChEMBL (share-alike tracked) + Drug Repurposing Hub data with provenance + license-register entries.",
+  "outputLicense": "MIT"
+}

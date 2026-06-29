@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-ingest-005",
+  "title": "Open Targets + DGIdb connectors (target-disease + drug-gene), version-pinned + license-verified",
+  "type": "code",
+  "priority": "high",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "drug-targets",
+    "data-ingestion",
+    "open-targets"
+  ],
+  "riskTier": "medium",
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "context": "M1 ingests in-scope sources. This task builds version-pinned, license-verified connectors for Open Targets (target-disease) and DGIdb (drug-gene). Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Build version-pinned, license-verified Open Targets and DGIdb connectors that ingest target-disease and drug-gene associations with full provenance into the data model.",
+  "acceptanceCriteria": [
+    "Open Targets (target-disease) and DGIdb (drug-gene) connectors ingest at a pinned release, recording provenance + license-register entry for each source",
+    "Only license-cleared (open/aggregate) data is ingested; license-compatibility + controlled-access-exclusion tests stay green",
+    "Ingested records conform to the data schema (002) with full source/version/retrieval provenance",
+    "Reviewed by the license & compliance reviewer and the maintainer"
+  ],
+  "output": "Connectors PR ingesting version-pinned Open Targets + DGIdb data into the evidence base with provenance + license-register entries.",
+  "outputLicense": "MIT"
+}

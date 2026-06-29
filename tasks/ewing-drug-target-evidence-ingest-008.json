@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-ingest-008",
+  "title": "PMC-OA literature corpus + ClinicalTrials.gov context + retraction/preprint flagging",
+  "type": "data",
+  "priority": "high",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "drug-targets",
+    "literature",
+    "clinical-trials"
+  ],
+  "riskTier": "medium",
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "context": "This task assembles the OA literature corpus and ClinicalTrials.gov context with a retraction/preprint screen. NC articles may be cited but their text is not redistributed; trials are context only, never enrollment advice. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Assemble an OA-licensed PMC literature corpus plus ClinicalTrials.gov context dataset with per-article license recording and a retraction/preprint flagging screen.",
+  "acceptanceCriteria": [
+    "Ingests only OA-licensed PMC articles; records per-article license; NC articles may be cited but their text is NOT redistributed",
+    "ClinicalTrials.gov used for context only - never enrollment advice",
+    "Retraction screen flags/rejects retracted papers; preprints flagged as not peer-reviewed",
+    "Reviewed by the license & compliance reviewer and the maintainer"
+  ],
+  "output": "/output/literature-trials-corpus dataset: OA PMC corpus (per-article license) + ClinicalTrials.gov context + retraction/preprint flags.",
+  "outputLicense": "CC-BY-4.0"
+}

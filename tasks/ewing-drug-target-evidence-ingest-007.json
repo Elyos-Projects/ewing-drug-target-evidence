@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-ingest-007",
+  "title": "DepMap dependency connector (cell-line aggregate CRISPR/RNAi; 'not patient data' labeled)",
+  "type": "code",
+  "priority": "high",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "drug-targets",
+    "data-ingestion",
+    "depmap"
+  ],
+  "riskTier": "medium",
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "context": "This task builds the DepMap connector for aggregate cell-line CRISPR/RNAi dependency data, which must always be labeled as cell-line model data and never represented as patient evidence. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Build a version-pinned DepMap connector ingesting aggregate cell-line CRISPR/RNAi dependency/sensitivity data with provenance, labeling every record as cell-line model data and never as patient/clinical evidence.",
+  "acceptanceCriteria": [
+    "Ingests aggregate cell-line model dependency/sensitivity data at a pinned release; records provenance + license in the register",
+    "Every record is labeled as cell-line model data and never represented as patient/clinical evidence",
+    "Ingested records conform to the data schema (002); controlled-access-exclusion tests stay green",
+    "Reviewed by the maintainer"
+  ],
+  "output": "DepMap connector PR ingesting pinned aggregate cell-line dependency data, each record labeled 'cell-line model - not patient data'.",
+  "outputLicense": "MIT"
+}

@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-normalize-009",
+  "title": "Identifier normalization (genes->HGNC/Ensembl, drugs->ChEMBL/RxNorm) + checksums + join tests",
+  "type": "code",
+  "priority": "high",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "drug-targets",
+    "normalization",
+    "data-integrity"
+  ],
+  "riskTier": "medium",
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "context": "Sources use different identifiers; this task normalizes genes to HGNC/Ensembl and drugs to ChEMBL/RxNorm so the same target/drug joins correctly, with checksums and join tests. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Normalize identifiers across all ingested sources (genes to HGNC/Ensembl, drugs to ChEMBL/RxNorm), record checksums on every normalized dataset, and pass join/mapping integrity tests.",
+  "acceptanceCriteria": [
+    "Maps identifiers across sources to stable references so the same target/drug joins correctly",
+    "Join/mapping tests pass; checksums recorded on every normalized dataset",
+    "Normalization preserves provenance back to each source record",
+    "Reviewed by the maintainer"
+  ],
+  "output": "Normalization PR: gene/drug identifier mapping + checksums + passing join/integrity tests across the ingested sources.",
+  "outputLicense": "MIT"
+}

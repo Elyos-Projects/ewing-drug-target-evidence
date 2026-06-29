@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-repo-004",
+  "title": "Monorepo + pnpm + TS/ESM + CI + provenance/license/retraction test harnesses (on fixtures)",
+  "type": "code",
+  "priority": "high",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "infrastructure",
+    "ci",
+    "tooling"
+  ],
+  "riskTier": "low",
+  "deliverable": "pr",
+  "tokenEstimate": "small",
+  "context": "The project needs a skeleton with the guardrail tests wired before any real data lands. This task builds the pnpm/TS/ESM monorepo and CI with the provenance, license, and retraction harnesses running on fixtures. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Stand up the pnpm/TS/ESM monorepo with green CI and wire the no-source-no-claim, license-compatibility/controlled-access-exclusion, and retraction-screen test harnesses on fixtures, with the 'research use only' banner in the card template.",
+  "acceptanceCriteria": [
+    "pnpm/TS/ESM monorepo; `pnpm build && pnpm test && pnpm lint` green in CI",
+    "Wires the no-source-no-claim (provenance-coverage), license-compatibility / controlled-access-exclusion, and retraction-screen test harnesses, running on fixtures",
+    "Card template carries the persistent 'research use only - not medical advice' banner",
+    "Reviewed by the maintainer"
+  ],
+  "output": "Repo skeleton PR: packages + CI workflow + provenance/license/retraction test harnesses on fixtures + card template banner.",
+  "outputLicense": "MIT"
+}

@@ -309,6 +309,51 @@ rotation + outcomes tracking in place. *(Adoption gated on a secured beneficiary
 
 ---
 
+## Generated task index
+
+Every milestone/backlog row above is now realized as a schema-valid, executable `tasks/<id>.json`
+(validated against `packages/schema/src/schemas.ts`; `filename == id`; all `status: open`). The JSON
+files carry the per-task `acceptanceCriteria` (reused verbatim from the "Acceptance criteria — key
+tasks" blocks where present, otherwise derived from each milestone's row title + Definition of Done),
+`context` (with the binding cancer guardrails), `objective`, and `output`. `TASKS.md` remains the
+human-readable backlog authority; `tasks/*.json` is what the Elyos CLI executes.
+
+**Fan-out notes (honest, bounded — no fabricated items):**
+
+- **`...-cards-013`** is kept as a single card-generation task over "the shortlist." The candidate-target
+  shortlist is *defined by* `...-scope-000` and is not enumerated in this backlog, so per-target card
+  JSONs are intentionally **not** fabricated here; cards expand against the shortlist once `scope-000`
+  fixes it.
+- **`...-i18n-024`** is one representative per-language translation task (`type: writing`,
+  `deliverable: translation`, `riskTier: high`). Concrete target languages are **not** enumerated in
+  the plan and are **not** fabricated; they expand per language on partner/scope confirmation, each
+  with its own credentialed-reviewer + advocate blocking sign-off, and **only if M5 shipped**.
+- **`...-patient-017` / `...-patient-018`** (M5) and **`...-i18n-024`** are HIGH-tier and **blocking-gated**
+  on a secured pediatric oncologist + patient/family advocate; they ship nothing until both sign off.
+  No task authored here produces medical advice, eligibility/enrollment determinations, dosing, trial
+  ranking, or prognosis — those remain refused per the binding guardrails.
+
+Generated ids (27 total; `scope-000` was the pre-existing seed, 26 added):
+
+```
+ewing-drug-target-evidence-scope-000        ewing-drug-target-evidence-cards-013
+ewing-drug-target-evidence-license-001      ewing-drug-target-evidence-review-014
+ewing-drug-target-evidence-schema-002       ewing-drug-target-evidence-publish-015
+ewing-drug-target-evidence-rubric-003       ewing-drug-target-evidence-repurpose-016
+ewing-drug-target-evidence-repo-004         ewing-drug-target-evidence-patient-017
+ewing-drug-target-evidence-ingest-005       ewing-drug-target-evidence-patient-018
+ewing-drug-target-evidence-ingest-006       ewing-drug-target-evidence-deliver-019
+ewing-drug-target-evidence-ingest-007       ewing-drug-target-evidence-sustain-020
+ewing-drug-target-evidence-ingest-008       ewing-drug-target-evidence-biomarker-021
+ewing-drug-target-evidence-normalize-009    ewing-drug-target-evidence-immuno-022
+ewing-drug-target-evidence-extract-010      ewing-drug-target-evidence-api-023
+ewing-drug-target-evidence-grade-011        ewing-drug-target-evidence-i18n-024
+ewing-drug-target-evidence-eval-012         ewing-drug-target-evidence-rarecancer-025
+                                            ewing-drug-target-evidence-trials-026
+```
+
+---
+
 ## Example task JSON
 
 Complete, schema-valid Task JSON for the first M0 task (`ewing-drug-target-evidence-scope-000`):

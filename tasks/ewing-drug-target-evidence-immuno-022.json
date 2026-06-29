@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-immuno-022",
+  "title": "Surface/antigen immunotherapy target overlap (feeds ewing-immunotherapy-target-catalog)",
+  "type": "research",
+  "priority": "low",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "drug-targets",
+    "immunotherapy",
+    "cross-project"
+  ],
+  "riskTier": "medium",
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "context": "Cross-project backlog item: surface/antigen immunotherapy target overlap from literature + cleared sources, feeding the sibling ewing-immunotherapy-target-catalog project. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Produce a sourced analysis of surface/antigen immunotherapy target overlap for Ewing from literature and cleared sources, for hand-off to ewing-immunotherapy-target-catalog.",
+  "acceptanceCriteria": [
+    "Identifies surface/antigen immunotherapy target overlap from literature + cleared sources; every assertion fully sourced",
+    "Holds the same license/controlled-access bar; research use only - not medical advice",
+    "Structured for hand-off to the ewing-immunotherapy-target-catalog project",
+    "Reviewed by a domain expert"
+  ],
+  "output": "/output/immuno-target-overlap.md — sourced surface/antigen immunotherapy target overlap analysis for ewing-immunotherapy-target-catalog.",
+  "outputLicense": "CC-BY-4.0"
+}

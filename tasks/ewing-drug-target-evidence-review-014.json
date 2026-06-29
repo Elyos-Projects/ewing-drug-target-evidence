@@ -1,0 +1,31 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-review-014",
+  "title": "Domain-expert dual sign-off of cards (accuracy, grading, honest conflicting-evidence; COI recusal)",
+  "type": "research",
+  "priority": "high",
+  "domain": [
+    "cancer",
+    "ewing-sarcoma",
+    "drug-targets",
+    "expert-review",
+    "governance"
+  ],
+  "riskTier": "medium",
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "context": "This task records the domain-expert dual sign-off of the evidence cards for biological accuracy, correct grading, and faithful conflicting-evidence capture, with COI disclosure and recusal. Card sign-off is gated on a secured domain expert. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Obtain and record a version-scoped dual domain-expert sign-off of the cards covering biological accuracy, correct grading, and faithful conflicting-evidence capture, with COI disclosure and recusal of any conflicted reviewer.",
+  "acceptanceCriteria": [
+    "A credentialed domain expert reviews each card for biological accuracy, correct grading, and faithful conflicting-evidence capture; dual sign-off recorded (two reviewers, or expert + maintainer)",
+    "Reviewer COI disclosed; a conflicted reviewer recuses; sign-off is version-scoped",
+    "Sign-off is a prerequisite gate for publish-015 and is blocked until a domain expert is secured"
+  ],
+  "output": "review/card-signoff.md — version-scoped dual domain-expert sign-off record (accuracy, grading, conflicting evidence, COI/recusal).",
+  "outputLicense": "CC-BY-4.0"
+}

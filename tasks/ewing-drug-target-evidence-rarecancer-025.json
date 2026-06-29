@@ -1,0 +1,32 @@
+{
+  "project": "ewing-drug-target-evidence",
+  "lane": "donated",
+  "urgent": false,
+  "status": "open",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "id": "ewing-drug-target-evidence-rarecancer-025",
+  "title": "Generalize pipeline + rubric as a reusable rare-cancer template",
+  "type": "code",
+  "priority": "low",
+  "domain": [
+    "cancer",
+    "rare-cancer",
+    "drug-targets",
+    "template",
+    "public-good"
+  ],
+  "riskTier": "medium",
+  "deliverable": "pr",
+  "tokenEstimate": "large",
+  "context": "Backlog item for public-good reuse beyond Ewing: generalize the ingestion/extraction/grading pipeline and the open rubric into a reusable rare-cancer evidence-base template, carrying the same guardrails. Binding cancer guardrails: open-access / aggregate / de-identified data ONLY (controlled-access dbGaP/EGA/individual biobanks and identifiable patient data out of scope); every source's license verified before use (NC-restricted sources like COSMIC/OncoKB/NC-DrugBank excluded or gated, never shipped); provenance on every assertion (no-source-no-claim); research use only - not medical advice. No beneficiary, domain expert, oncologist, or patient advocate is yet secured.",
+  "objective": "Generalize the pipeline and open grading rubric into a reusable, documented rare-cancer evidence-base template that carries the provenance, license, and refusal guardrails forward to new cancers.",
+  "acceptanceCriteria": [
+    "Pipeline + rubric extracted into a reusable rare-cancer template (parameterized by disease/source set)",
+    "Template carries the binding guardrails (open/aggregate/de-identified only; no-source-no-claim; license/controlled-access exclusion; research use only)",
+    "Documented with an example instantiation; CI green",
+    "Reviewed by the maintainer"
+  ],
+  "output": "Reusable rare-cancer template PR (generalized pipeline + rubric + guardrails + docs).",
+  "outputLicense": "MIT"
+}
