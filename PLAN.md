@@ -256,13 +256,13 @@ process) rather than proceeding.
 A **data/evidence pipeline**, not an interactive app. The output is an open dataset + a thin static
 research-facing view.
 
-**Stack.** TypeScript, ESM, pnpm workspaces (consistent with Elyos engineering conventions). Node
+**Stack.** TypeScript, ESM, pnpm workspaces (consistent with Hee-Lee Oss engineering conventions). Node
 for ingestion/transform CLIs. Source data normalized to JSON/Parquet + a relational store
 (SQLite/Postgres) for joins; the published artifact is a versioned, checksummed dataset (JSON/CSV +
 a datasheet) plus a static, accessible browsable site (e.g., Astro/Next static export). Anthropic
 Claude as the extraction/synthesis reasoning layer behind a thin, provider-neutral LLM client
 (model selection and pricing per the Claude API skill; the agent-neutral core carries no
-vendor-specific logic, per Elyos rules). Code license **MIT**; content/dataset license
+vendor-specific logic, per Hee-Lee Oss rules). Code license **MIT**; content/dataset license
 **CC-BY-4.0**; provenance/attribution preserved to every upstream source per its terms.
 
 **Pipeline stages**
@@ -404,7 +404,7 @@ Zenodo) for citability.
 data by construction — only aggregate/open sources. No personal data is collected from users of the
 research view. Reviewer identities (experts, oncologist, advocate) are recorded only with consent in
 a reviewers ledger and scoped to the versions they approved. **No secrets, tokens, or API keys** in
-logs, datasets, or committed files (Elyos rule).
+logs, datasets, or committed files (Hee-Lee Oss rule).
 
 **Attribution.** Every upstream source is attributed per its license in the datasheet and inline;
 redistribution preserves attribution and share-alike where required. Patient-facing material (if
@@ -528,7 +528,7 @@ Dependencies flow M0 → M1 → M2 → M3 → M4 → M6, with M5 a gated optiona
 ## Work breakdown
 
 The itemized, schema-mapped backlog lives in **`TASKS.md`**: ~20 tasks across M0–M6 plus a future
-backlog, each mapped to the Elyos Task JSON schema, with per-task acceptance criteria for the most
+backlog, each mapped to the Hee-Lee Oss Task JSON schema, with per-task acceptance criteria for the most
 important items, milestone Definitions of Done, and a complete, schema-valid example Task JSON for
 the first M0 task (scope + source-license screening — the binding guardrail-leading item). The first
 build items are the **scope/license/provenance guardrails and the open grading rubric**, reflecting
@@ -561,7 +561,7 @@ the oncologist + patient-advocate blocking gate.
 - **Partner / beneficiary: TO BE SECURED** — a Ewing/sarcoma research lab/consortium, a
   cooperative-group sarcoma science committee, or a sarcoma research-funding advocacy organization.
 - **Community / board:** license edge-cases (e.g., whether any NC source use is ever permissible),
-  the patient-layer go/no-go, and the build-vs-mothball/pivot decision go through Elyos governance,
+  the patient-layer go/no-go, and the build-vs-mothball/pivot decision go through Hee-Lee Oss governance,
   against the published conflict-of-interest and veto checklist.
 
 **Disagreement fallback.** On scientific accuracy, the domain expert's "do not ship — inaccurate"
@@ -583,12 +583,12 @@ override.
   individual biobanks, COSMIC, OncoKB, NC DrugBank fields.
 - **Vetted bodies (patient layer only):** NCI, Children's Oncology Group (COG), ESMO, CCLG — the
   *only* permitted sources for patient-facing education.
-- **Upstream/sibling Elyos projects:** `ewsr1-fli1-knowledge-graph`, `ewing-open-data-catalog`,
+- **Upstream/sibling Hee-Lee Oss projects:** `ewsr1-fli1-knowledge-graph`, `ewing-open-data-catalog`,
   `ewing-literature-corpus`, `ewing-immunotherapy-target-catalog`, `ewing-biomarker-evidence-cards`
   (shared sources, identifiers, and a natural pivot home for the cards).
-- **Elyos pieces:** `packages/schema` (Task JSON), `CLAUDE.md` work rules + refusal guardrails,
+- **Hee-Lee Oss pieces:** `packages/schema` (Task JSON), `CLAUDE.md` work rules + refusal guardrails,
   `docs/good-deed-definition.md` (risk tiers), `planning/ROADMAP.md` Track 8 cancer guardrails,
-  Elyos governance for license/edge-case/patient-layer decisions.
+  Hee-Lee Oss governance for license/edge-case/patient-layer decisions.
 - **Human/decision dependencies (critical path):** a secured **domain expert** (gates M3 card
   sign-off); secured **oncologist + patient advocate** (gate all of M5); a secured **beneficiary +
   steward** (gates M6 adoption).
@@ -611,7 +611,7 @@ override.
 | No beneficiary secured → can't reach Definition of Shipped | High | High | Honest `TO BE SECURED`/`verifiedNeed:false`; dated partner plan; build-vs-mothball/pivot rule (~2027-03-31: pivot cards into sibling KG/catalog projects or mothball) | Steward / Maintainer |
 | Evidence goes stale as the field moves | High | Medium | `lastVerified`/`validUntil` staleness fail-safe (auto-flag/withhold + re-review); version-pinned sources with a refresh cadence | Maintainer |
 | Source identifier mismatches corrupt joins (wrong drug/target merged) | Medium | High | Normalize to stable identifiers (HGNC/Ensembl/ChEMBL); mapping tests; expert spot-check of joins | Maintainer |
-| Commercial steering (a card favors one company's drug) | Low | High | Target/mechanism-first analysis; commercial neutrality rule; reviewer COI disclosure + recusal; no for-profit primary benefit (Elyos rule) | Domain expert |
+| Commercial steering (a card favors one company's drug) | Low | High | Target/mechanism-first analysis; commercial neutrality rule; reviewer COI disclosure + recusal; no for-profit primary benefit (Hee-Lee Oss rule) | Domain expert |
 
 ---
 
@@ -632,7 +632,7 @@ output as if it were clinical advice.
   ingested/normalized/published dataset; version-pinned sources; deterministic regeneration so
   tampering is detectable by re-run + diff; DOI-minted immutable releases.
 - **Secrets handling:** the Claude API key and any tokens live only in environment/secret stores,
-  never in logs, datasets, receipts, or committed files (Elyos rule); dependency + secret scanning
+  never in logs, datasets, receipts, or committed files (Hee-Lee Oss rule); dependency + secret scanning
   in CI.
 - **No PII by construction:** only aggregate/open sources; no user accounts on the research view; no
   personal data collected. Reviewer identities stored only with consent, version-scoped.
@@ -690,11 +690,11 @@ oncologist + advocate sign-off on any material change.
 ## References
 
 - Proposal: `governance/proposals/ewing-drug-target-evidence.md` *(TO BE CREATED)*
-- Elyos work rules & refusal guardrails: `CLAUDE.md`
+- Hee-Lee Oss work rules & refusal guardrails: `CLAUDE.md`
 - Good-deed definition & risk tiers: `docs/good-deed-definition.md`
 - Task JSON schema: `packages/schema/src/schemas.ts`
 - Portfolio roadmap + Track 8 cancer guardrails: `planning/ROADMAP.md`
-- Sibling Elyos plans for house style: `planning/projects/public-official-guide/{PLAN,TASKS}.md`
+- Sibling Hee-Lee Oss plans for house style: `planning/projects/public-official-guide/{PLAN,TASKS}.md`
 - Sibling cancer projects (shared sources / pivot home): `ewsr1-fli1-knowledge-graph`,
   `ewing-open-data-catalog`, `ewing-literature-corpus`, `ewing-biomarker-evidence-cards`,
   `ewing-immunotherapy-target-catalog`
@@ -769,7 +769,7 @@ the sections above (not merely proposed):
 ## Review sign-off
 
 **Reviewer:** Plan author (senior staff engineer + TPM), self-review pass for completeness and
-correctness against the PLAN_SPEC 17-section structure, the Ofelia depth bar, the Elyos rules
+correctness against the PLAN_SPEC 17-section structure, the Ofelia depth bar, the Hee-Lee Oss rules
 (`CLAUDE.md`), the good-deed definition + risk tiers, the Track-8 cancer guardrails, and the Task
 JSON schema. **Date:** 2026-06-28.
 
@@ -802,7 +802,7 @@ criteria for the key items, milestone Definitions of Done, and a complete exampl
 - *Task ID/dependency consistency:* IDs are unique and stable (`ewing-drug-target-evidence-<area>-NNN`);
   dependency references (e.g., `eval-012` depends on `extract-010`; `cards-013` on `grade-011`+`eval-012`)
   resolve to real tasks; reviewer roles match the Governance section.
-- *Elyos engineering conventions:* TypeScript/ESM/pnpm; MIT code / CC-BY-4.0 content; agent-neutral
+- *Hee-Lee Oss engineering conventions:* TypeScript/ESM/pnpm; MIT code / CC-BY-4.0 content; agent-neutral
   core with Anthropic specifics behind a provider-neutral LLM client; no secrets in logs/artifacts.
 
 **Outstanding items for a human decision** (also in *Open questions*): whether to pursue the
@@ -812,4 +812,4 @@ size; the publishing/DOI venue; and the exact extraction-accuracy threshold/samp
 these block M0–M2; all are scheduled or gated.
 
 **Verdict:** Plan and backlog are internally consistent, schema-valid, guardrail-compliant, and at
-the required depth. Approved as Draft v0.1.0 for Elyos governance review.
+the required depth. Approved as Draft v0.1.0 for Hee-Lee Oss governance review.

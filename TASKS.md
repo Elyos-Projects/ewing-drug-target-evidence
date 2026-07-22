@@ -18,9 +18,9 @@ behind a BLOCKING credentialed oncologist + patient-advocate review (riskTier hi
 No beneficiary, domain expert, oncologist, or patient advocate is yet secured, so delivery-dependent
 tasks carry `requestor: TO BE SECURED` and `verifiedNeed: false`.
 
-## How these tasks map to Elyos
+## How these tasks map to Hee-Lee Oss
 
-Each task below becomes an Elyos **Task JSON** validated against `packages/schema/src/schemas.ts`.
+Each task below becomes a Hee-Lee Oss **Task JSON** validated against `packages/schema/src/schemas.ts`.
 Field mapping:
 
 - **id** — stable slug `ewing-drug-target-evidence-<area>-NNN`.
@@ -316,7 +316,7 @@ Every milestone/backlog row above is now realized as a schema-valid, executable 
 files carry the per-task `acceptanceCriteria` (reused verbatim from the "Acceptance criteria — key
 tasks" blocks where present, otherwise derived from each milestone's row title + Definition of Done),
 `context` (with the binding cancer guardrails), `objective`, and `output`. `TASKS.md` remains the
-human-readable backlog authority; `tasks/*.json` is what the Elyos CLI executes.
+human-readable backlog authority; `tasks/*.json` is what the Hee-Lee Oss CLI executes.
 
 **Fan-out notes (honest, bounded — no fabricated items):**
 

@@ -302,7 +302,7 @@ calibration.
   license reviewer and (for any patient layer) the oncologist + advocate blocking gate.
 - **No silent contradiction resolution.** Claude flags conflicts; the expert decides how the card
   represents them.
-- Provider-neutral: keep Claude behind the thin LLM client per Elyos core rules; record
+- Provider-neutral: keep Claude behind the thin LLM client per Hee-Lee Oss core rules; record
   extractor/model version on every assertion for reproducibility.
 
 ---
